@@ -1,3 +1,7 @@
 All the previous ideas have a poor interaction... and the function of this are ery similar that other products of the market...    We try to explore more about what kind of camera we can do with one awesome function that other cameras don't offer.
 
-And the solution that we have is..... ![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjAuNna5MLXAhVHQBoKHXdNCawQjRwIBw&url=http%3A%2F%2Fuaccomunicacion.blogspot.com%2F2011%2F02%2Fconcurso-para-la-creacion-del-titulo.html&psig=AOvVaw1vqCrbMQrTQUWUsyl5lQP8&ust=1510911103489679)
+And the solution that we have is..... **3D imagge!!**
+
+# **How works the estereoscopic imagges?**
+ The illusion of depth in a photograph is created by presenting a **slightly different image for each eye**, as in our usual way of seeing. Many 3D screens use this method to transmit images.  In this case the difference of the imagges is the **color** and a **gap between then**.  This gap corresponds to the separation of the eyes and the colors have to be complementary of RGB (light colors) because when you mix the 2 complementary colors you have all the colors.
+
