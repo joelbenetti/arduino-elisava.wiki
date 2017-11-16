@@ -1,0 +1,3 @@
+All the previous ideas have a poor interaction... and the function of this are ery similar that other products of the market...    We try to explore more about what kind of camera we can do with one awesome function that other cameras don't offer.
+
+And the solution that we have is..... ![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjAuNna5MLXAhVHQBoKHXdNCawQjRwIBw&url=http%3A%2F%2Fuaccomunicacion.blogspot.com%2F2011%2F02%2Fconcurso-para-la-creacion-del-titulo.html&psig=AOvVaw1vqCrbMQrTQUWUsyl5lQP8&ust=1510911103489679)
