@@ -10,3 +10,5 @@
 [[prototyping]]
 
 [[how we will do?]]
+
+[[testing the photos]]
