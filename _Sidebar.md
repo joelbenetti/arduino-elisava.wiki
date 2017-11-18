@@ -18,3 +18,5 @@
 # testing codes
 
 [[servo test]]
+
+[[LDR test]]
