@@ -11,4 +11,4 @@ the next step is decide what kind of components we need to make of shutter, quit
 **flaix:** one led of high beam
 
 
-you can see some examples of how control them at the section [[components test]]
+you can see some examples of how control them at the section testing codes
