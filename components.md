@@ -1,10 +1,10 @@
 the next step is decide what kind of components we need to make of shutter, quit an put the filters, the movement of the camera, to calculate the value of the light etc...
 
-**shutter:** to make the shutter we need one servo (180º), this servo put or release the wall of the pin hole. 
+**shutter:** to make the shutter we need one servo (180º), this servo put or release the wall of the pin hole. [[servo test]]
 
 **filter managment:** to control the filters time we use another 2 servos that wors as the same mode of the shutter.
 
-**Light sensor:** this is a function for one (or two) LDR (light diode resistor)
+**Light sensor:** this is a function for one (or two) LDR (light diode resistor) [[LDR test]]
 
 **movement of the camera:** we think that the best option is the stepper motor because it have a lot of precision and strenght to move all the structure, but you can use another servo (360º).
 
