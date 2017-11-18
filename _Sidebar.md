@@ -20,3 +20,5 @@
 [[servo test]]
 
 [[LDR test]]
+
+[[mixing LDR and servo]]
