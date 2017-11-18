@@ -12,3 +12,7 @@
 [[how we will do?]]
 
 [[testing the photos]]
+
+[[components]]
+
+# testing codes
