@@ -6,7 +6,11 @@ the next step is decide what kind of components we need to make of shutter, quit
 
 **Light sensor:** this is a function for one (or two) LDR (light diode resistor) [[LDR test]]
 
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/ldr.jpg)
+
 **movement of the camera:** we think that the best option is the stepper motor because it have a lot of precision and strenght to move all the structure, but you can use another servo (360º).
+
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/stepper.jpg)
 
 **flaix:** one led of high beam
 
