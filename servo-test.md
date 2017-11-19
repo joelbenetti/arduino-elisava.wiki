@@ -1,8 +1,9 @@
-In this page we learn how to control one sevo motor
+## In this page we learn how to control one sevo motor
 
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/servo%20montaje.PNG)
 
 ```java
-// include the servo lirarie
+// include the servo librarie
 #include <Servo.h>
 
 //declare the servo with one name that you chose
