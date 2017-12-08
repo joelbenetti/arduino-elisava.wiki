@@ -1,3 +1,6 @@
+YOU CAN FIND MORE INFORMATION ON https://www.prometec.net/motor-28byj-48/ this page **is a summary of this page**
+
+
 the steper are a little bit different than servos, you can controll it by the librerie servo or with matrix arrays. 
 
 The stepper have **4 coils** and you can control this coils giving possitive or negative, there is very interesting because allows you to take advantage of the **operating method** that most interests you.
