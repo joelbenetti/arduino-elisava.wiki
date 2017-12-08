@@ -15,6 +15,6 @@ If we think about the film developer and we start to investigate a little we wil
 (FOTO EN POLVO Y CONCENTRADO)
 
 
-The preparation of this mixture is very easy: you have to heat the indicated quantity of water (it depends on the amount you buy the proportions change) in our case it was 1 liro of water at 60 degrees and then pour one envelope and the other one way that removing the solution there is no trace. It is recommended to make the mixture in a 5-liter bottle because it is made that the nozzle is bigger and allows us to pour the powders and remove more easily. To partit of here there is let leave the mixture a few days, there are those who strain it so that there is no solid remainder in the background .. This yes; for its use you have to let it cool.
+The preparation of this mixture is very easy: you have to heat the indicated quantity of water (it depends on the amount you buy the proportions change) in our case it was 1 liter of water at 60 degrees and then pour one envelope and the other one way that removing the solution there is no trace. It is recommended to make the mixture in a 5-liter bottle because it is made that the nozzle is bigger and allows us to pour the powders and remove more easily. To partit of here there is let leave the mixture a few days, there are those who strain it so that there is no solid remainder in the background .. This yes; for its use you have to let it cool.
 
 (FOTO DE LA MEZCLA)
