@@ -5,6 +5,7 @@ First we will explain how the development with the photographic paper is done th
 (FOTO CUARTO OSCURO CON LAS DOS DISPOSICIONES)
 
 **What chemical products do we use?**
+
 We will talk about the essential chemicals to reveal our negatives, obviously you can expand the collection by buying toilets, dyes or others. To start we will need 3 products, we have chosen a brand that is quite well known and at the same time a good quality price and easy to get current; the brand is Ilford. To start we will need the _Multigrade_ which is a photographic paper, followed by the _ID-11 Developer_ for the film and the _Rapid Fixer_, fixer. The unemployed bathroom will be replaced at the moment by water with vinegar. The products mentioned above can be found in Amazon, Ebay, pixmania and many others ... When we finish we will leave the direct links to the purchase.
 
 (FOTO DE LOS PRODUCTOS)
