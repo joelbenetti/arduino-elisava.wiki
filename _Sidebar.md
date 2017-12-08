@@ -13,6 +13,8 @@
 
 [[testing the photos]]
 
+[[Development photos]]
+
 [[components]]
 
 # testing codes
