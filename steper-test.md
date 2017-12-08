@@ -1,5 +1,7 @@
 YOU CAN FIND MORE INFORMATION ON https://www.prometec.net/motor-28byj-48/ this page **is a summary of this page**
 
+***
+
 
 the steper are a little bit different than servos, you can controll it by the librerie servo or with matrix arrays. 
 
