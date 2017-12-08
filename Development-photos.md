@@ -44,3 +44,6 @@ Now let's talk about paper; in our case we have chosen two types, 10x15 for smal
 (FOTO PAPELES)
 
 
+As for the enlargement process, it is the best moment of development, as it is when you unroll the negative of the spiral. Keep in mind that exposure in the enlarger is what the black will give us, not the developer. It is advisable to separate the enlarger from the developer because the light could veil the negative that we are trying to reveal. The exposure time and the amount of liquid exposed will be related to the size of the photograph. In the instructions we will always find the times.
+
+
