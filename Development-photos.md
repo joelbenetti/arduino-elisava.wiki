@@ -47,7 +47,8 @@ In the mixture of the fixative solution it is exactly the same as the developer 
 
 Now we will dedicate a few lines to explain the operation of the enlarger, since to reveal our copies the essential thing is with what we are going to enlarge them, for that we need to find an enlarger; either from the family or bought second hand. In our case we bought one for wallapop for 30 euros. We have to mention that another important point is the bulb because this bulb is not normal but these bulbs are slightly overvolted and being second hand this bulb could be fused or fail from time to time. It should be said that the useful life of this bulb is much lower than that of a normal one.
 
-(FOTO AMPLIADORA)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/ampliadora.jpg)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/ampliadora2.jpg)
 
 
 Now let's talk about paper; in our case we have chosen two types, 10x15 for small copies and 20x25 for large copies.
