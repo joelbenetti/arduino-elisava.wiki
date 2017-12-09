@@ -2,7 +2,7 @@ the next step is decide what kind of components we need to make of shutter, quit
 
 **shutter:** to make the shutter we need one servo (180º), this servo put or release the wall of the pin hole. [[servo test]]
 
-
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/towerpro-sg-90.jpg)
 
 **filter managment:** to control the filters time we use another 2 servos that wors as the same mode of the shutter.
 
