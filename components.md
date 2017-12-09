@@ -5,6 +5,7 @@ the next step is decide what kind of components we need to make of shutter, quit
 ![](https://github.com/joelbenetti/arduino-elisava/blob/master/towerpro-sg-90.jpg)
 
 **filter managment:** to control the filters time we use another 2 servos that wors as the same mode of the shutter.
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/towerpro-sg-90.jpg)
 
 **Light sensor:** this is a function for one (or two) LDR (light diode resistor) [[LDR test]]
 
@@ -15,6 +16,7 @@ the next step is decide what kind of components we need to make of shutter, quit
 ![](https://github.com/joelbenetti/arduino-elisava/blob/master/stepper.jpg)
 
 **flaix:** one led of high beam
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/led.jpg)
 
 
 you can see some examples of how control them at the section testing codes
