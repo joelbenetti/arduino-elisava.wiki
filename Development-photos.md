@@ -54,9 +54,9 @@ Now let's talk about paper; in our case we have chosen two types, 10x15 for smal
 
 
 As for the enlargement process, it is the best moment of development, as it is when you unroll the negative of the spiral. Keep in mind that exposure in the enlarger is what the black will give us, not the developer. It is advisable to separate the enlarger from the developer because the light could veil the negative that we are trying to reveal. The exposure time and the amount of liquid exposed will be related to the size of the photograph. In the instructions we will always find the times.
-**Bathroom in unemployment.** The unemployed bathroom in our case we have made it home although there are also in the market that these change color when they are effective. In our case you have to leave the copy for about 30-45 seconds. This time is due to the fact that if you leave it exposed for longer, the fixative can lose its effectiveness. Do not drip the copy until it drips and then transfer it to the fixing tray.
-
+**Bathroom in unemployment.
+** The unemployed bathroom in our case we have made it home although there are also in the market that these change color when they are effective. In our case you have to leave the copy for about 30-45 seconds. This time is due to the fact that if you leave it exposed for longer, the fixative can lose its effectiveness. Do not drip the copy until it drips and then transfer it to the fixing tray.
 
 **Fixer of the image.** Finally we find the fixing bath in which the quality of our photography is determined. You have to pay attention to the manufacturer to use the indicated time. It should be noted that this time must be waved so that the image is on paper.
 
-(foto esquema)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/proceso.jpg)
