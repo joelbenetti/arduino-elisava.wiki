@@ -2,4 +2,9 @@ We know what we have to do but... this is information is all good? the **doble e
 
 Resuts:
 
-(insert photos)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/fotos1.png)
+
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/fotos2.png)
+
+
+you should have the shutter open aprox 5-6 minutes, if the pictures come white, you have to take more time and if the picture comes black you have to take less time of exposition.
