@@ -16,6 +16,7 @@ the next step is decide what kind of components we need to make of shutter, quit
 ![](https://github.com/joelbenetti/arduino-elisava/blob/master/stepper.jpg)
 
 **flaix:** one led of high beam
+
 ![](https://github.com/joelbenetti/arduino-elisava/blob/master/led.jpg)
 
 
