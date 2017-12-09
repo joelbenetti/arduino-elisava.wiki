@@ -58,5 +58,5 @@ As for the enlargement process, it is the best moment of development, as it is w
 **Bathroom in unemployment.** The unemployed bathroom in our case we have made it home although there are also in the market that these change color when they are effective. In our case you have to leave the copy for about 30-45 seconds. This time is due to the fact that if you leave it exposed for longer, the fixative can lose its effectiveness. Do not drip the copy until it drips and then transfer it to the fixing tray.
 
 **Fixer of the image.** Finally we find the fixing bath in which the quality of our photography is determined. You have to pay attention to the manufacturer to use the indicated time. It should be noted that this time must be waved so that the image is on paper.
-
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/process.jpg)
 
