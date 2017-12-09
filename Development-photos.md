@@ -10,7 +10,7 @@ We will explain how the development is done with the reel and photographic paper
 We will talk about the essential chemicals to reveal our negatives, obviously you can expand the collection by buying toilets, dyes or others. To start we will need 3 products, we have chosen a brand that is quite well known and at the same time a good quality price and easy to get current; the brand is Ilford. To start we will need the _Multigrade_ which is a photographic paper, followed by the _ID-11 Developer_ for the film and the _Rapid Fixer_, fixer. The unemployed bathroom will be replaced at the moment by water with vinegar. The products mentioned above can be found in Amazon, Ebay, pixmania and many others ... When we finish we will leave the direct links to the purchase.
 
 
-![](https://github.com/joelbenetti/arduino-elisava/blob/master/papel.jpg)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/papel2.jpg)
 
 https://www.amazon.es/Ilford-Multigrade-Deluxe-Papel-fotográfico/dp/B000KZ62HK/ref=sr_1_31?ie=UTF8&qid=1512841241&sr=8-31&keywords=ilford+multigrade
 
@@ -48,12 +48,9 @@ In the mixture of the fixative solution it is exactly the same as the developer 
 Now we will dedicate a few lines to explain the operation of the enlarger, since to reveal our copies the essential thing is with what we are going to enlarge them, for that we need to find an enlarger; either from the family or bought second hand. In our case we bought one for wallapop for 30 euros. We have to mention that another important point is the bulb because this bulb is not normal but these bulbs are slightly overvolted and being second hand this bulb could be fused or fail from time to time. It should be said that the useful life of this bulb is much lower than that of a normal one.
 
 ![](https://github.com/joelbenetti/arduino-elisava/blob/master/ampliadora.jpg)
-![](https://github.com/joelbenetti/arduino-elisava/blob/master/ampliadora2.jpg)
 
 
 Now let's talk about paper; in our case we have chosen two types, 10x15 for small copies and 20x25 for large copies.
-
-(FOTO PAPELES)
 
 
 As for the enlargement process, it is the best moment of development, as it is when you unroll the negative of the spiral. Keep in mind that exposure in the enlarger is what the black will give us, not the developer. It is advisable to separate the enlarger from the developer because the light could veil the negative that we are trying to reveal. The exposure time and the amount of liquid exposed will be related to the size of the photograph. In the instructions we will always find the times.
