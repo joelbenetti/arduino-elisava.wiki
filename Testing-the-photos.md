@@ -8,3 +8,5 @@ Resuts:
 
 
 you should have the shutter open aprox 5-6 minutes, if the pictures come white, you have to take more time and if the picture comes black you have to take less time of exposition.
+
+You can see more information on http://www.pinhole.org/exposure-guide/ 
