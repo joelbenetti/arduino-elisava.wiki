@@ -59,5 +59,5 @@ As for the enlargement process, it is the best moment of development, as it is w
 
 **Fixer of the image.** Finally we find the fixing bath in which the quality of our photography is determined. You have to pay attention to the manufacturer to use the indicated time. It should be noted that this time must be waved so that the image is on paper.
 
-![](https://github.com/joelbenetti/arduino-elisava/blob/master/process.jpg)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/process2.jpg)
 
