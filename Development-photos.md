@@ -61,3 +61,5 @@ As for the enlargement process, it is the best moment of development, as it is w
 
 ![](https://github.com/joelbenetti/arduino-elisava/blob/master/1.jpg)
 
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/process.gif)
+
