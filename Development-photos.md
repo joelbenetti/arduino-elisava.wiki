@@ -37,11 +37,12 @@ The preparation of this mixture is very easy: you have to heat the indicated qua
 Another issue to consider is the temperature at which we work and we have the chemicals since they do not work in the same way but it influences the development time. For example if we work at 30 degrees the development will go much faster than if we worked at 10. The ideal temperature is 20 degrees which is the temperature indicated by all the instructions of the products and thus not having to make calculations with the times.
 We continue with the dissolutions and substitutes; As we have indicated previously, we have not bought a stagnant bathroom, it can be said that a lot of people use the stall with water and vinegar in a ratio of 1 + 3 or 1 + 4.
 
-(FOTO MEZCLA)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/aguayvinagre.jpg)
 
 In the mixture of the fixative solution it is exactly the same as the developer simply by changing the proportions to 2 liters of water 0.5 liters of fixer. You will find these proportions in the instructions of the products and you can choose the ones that best suit you depending on your needs.
 
-(FOTO MEZCLA)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/fijador2.jpg)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/garrafa.jpg)
 
 
 Now we will dedicate a few lines to explain the operation of the enlarger, since to reveal our copies the essential thing is with what we are going to enlarge them, for that we need to find an enlarger; either from the family or bought second hand. In our case we bought one for wallapop for 30 euros. We have to mention that another important point is the bulb because this bulb is not normal but these bulbs are slightly overvolted and being second hand this bulb could be fused or fail from time to time. It should be said that the useful life of this bulb is much lower than that of a normal one.
