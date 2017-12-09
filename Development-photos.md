@@ -30,7 +30,8 @@ If we think about the film developer and we start to investigate a little we wil
 
 The preparation of this mixture is very easy: you have to heat the indicated quantity of water (it depends on the amount you buy the proportions change) in our case it was 1 liter of water at 60 degrees and then pour one envelope and the other one way that removing the solution there is no trace. It is recommended to make the mixture in a 5-liter bottle because it is made that the nozzle is bigger and allows us to pour the powders and remove more easily. To partit of here there is let leave the mixture a few days, there are those who strain it so that there is no solid remainder in the background .. This yes; for its use you have to let it cool.
 
-(FOTO DE LA MEZCLA)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/sobresrevelador.jpg)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/garrafa.jpg)
 
 
 Another issue to consider is the temperature at which we work and we have the chemicals since they do not work in the same way but it influences the development time. For example if we work at 30 degrees the development will go much faster than if we worked at 10. The ideal temperature is 20 degrees which is the temperature indicated by all the instructions of the products and thus not having to make calculations with the times.
