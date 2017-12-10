@@ -1,4 +1,6 @@
-On this page we make the shutter of the camera to check if the components works like we like:
+### **On this page we make the shutter of the camera to check if the components works like we like:**
+
+
 
 ```java
 
