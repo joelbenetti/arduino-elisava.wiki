@@ -1,1 +1,1 @@
-![](https://github.com/joelbenetti/arduino-elisava/blob/master/diagramaflux.png)
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/diagramadeflux2.png)
