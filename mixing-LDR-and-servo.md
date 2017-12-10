@@ -1,6 +1,6 @@
 ### **On this page we make the shutter of the camera to check if the components works like we like:**
 
-
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/ldrmixed.png)
 
 ```java
 
