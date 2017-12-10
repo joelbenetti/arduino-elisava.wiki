@@ -17,6 +17,8 @@
 
 [[components]]
 
+[[Flow diagram]]
+
 # testing codes
 
 [[servo test]]
