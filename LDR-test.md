@@ -1,5 +1,7 @@
 in this page we learn how control some component depending of the value of the LDR, the led comes high or low depending of the light of the environment (like automatic car lights).
 
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/lrdarduino.jpg)
+
 ```java
 int ldr=A5;       //LDR pin ANALOG PINS
 
