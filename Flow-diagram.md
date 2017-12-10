@@ -1,0 +1,1 @@
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/diagramaflux.png)
