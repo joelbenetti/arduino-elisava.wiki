@@ -28,3 +28,7 @@
 [[mixing LDR and servo]]
 
 [[steper test]]
+
+#final model
+[[model]]
+[[final code]]
