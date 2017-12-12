@@ -5,3 +5,5 @@ This wiki is about the project of **Joel Benetti** & **Judith Marimon**, one pro
 You can see all the **process of design** and how the project evolve at the time. 
 
 We hope that you like and and that you will **encourage it to prove it!!**
+
+![](https://github.com/joelbenetti/arduino-elisava/blob/master/IMG_20171212_145205_HDR.jpg)
