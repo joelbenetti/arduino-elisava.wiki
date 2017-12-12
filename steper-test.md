@@ -24,6 +24,7 @@ it haves max strenght works with 2 coils at each step, it have **more power** th
 if you invert the numbers (0 comes 1 and 1 comes 0) the stepper turns on the other direction.
 
 ```java
+// https://www.prometec.net/motor-28byj-48/
 // define the pins that are conected the coils 
 
 int IN1=  11;   //coil 1
@@ -80,6 +81,7 @@ it works with one coil at each step, haves **less power** than the normal but co
   {0, 0, 0, 1}   
 
 ```java
+// https://www.prometec.net/motor-28byj-48/
 // define the pins of coils
 
 int IN1=8;     //coil 1
@@ -139,6 +141,7 @@ this king of matrix permit the stepper have **more steps** than the other method
  
 
 ```java
+// https://www.prometec.net/motor-28byj-48/
 // define the pins that are conected the coils 
 
 int IN1=  11;   //coil 1
